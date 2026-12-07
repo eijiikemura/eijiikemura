@@ -1,45 +1,53 @@
-# Eiji Ikemura
+# Hi, I'm Eiji Ikemura 👋
 
-個人でソフトウェアを開発しています。
+I'm an independent software developer based in Japan 🇯🇵.
 
-自分が使いたいツールや、開発の中で感じた課題を解決するためのツールを作り、オープンソースとして公開しています。
+I build open-source tools to improve my own development workflows and share them with other developers.
 
-主にデータベース開発、セキュリティ、開発支援ツールなどに取り組んでいます。
+My main project is **MonaBase**, a free, open-source, AI-native database IDE.
 
-## 公開しているOSS
+## 🗄️ MonaBase — Open-Source Database IDE
 
-### 🗄️ MonaBase — データベースIDE
+MonaBase is a desktop database IDE for **Oracle Database, PostgreSQL, and MySQL**.
 
-Oracle Database、PostgreSQL、MySQLに対応した無料のオープンソースDB IDEです。
+I'm developing MonaBase as my primary database development tool, focusing on practical features, usability, and developer productivity.
 
-SQL開発、AI支援、トレースデバッグ、ER図、Git連携、データマスキング、SQL結果比較、回帰テストなどの機能を備えています。
+### Key Features
 
-自分自身が日常的に使うDB開発ツールとして、継続的に改善しています。
+- **SQL Development** — Write, execute, and analyze SQL queries.
+- **AI Assistance** — SQL generation, tuning, debugging, and test-data generation.
+- **Vector Search** — Build and test semantic search workflows with supported Oracle and PostgreSQL databases.
+- **Trace Debugging** — Investigate stored-program execution with recorded traces and variable values.
+- **Git Integration** — Version control for stored-program source code and ER diagrams.
+- **Regression Testing** — Save and rerun tests for stored programs.
+- **Data Masking** — Generate pseudonymized JSON without modifying the source database.
+- **SQL Result Comparison** — Compare query results and identify differences.
 
-- [公式サイト](https://eijiikemura.github.io/monabase/ja/)
-- [GitHub](https://github.com/eijiikemura/monabase)
+### Links
 
-### 🛡️ MonaTrack — SBOM・脆弱性管理ツール
+🌐 [Official Website](https://eijiikemura.github.io/monabase/)
 
-ソフトウェアの構成情報（SBOM）と既知の脆弱性を管理するためのオープンソースツールです。
+💻 [GitHub Repository](https://github.com/eijiikemura/monabase)
 
-ローカル環境での構成収集、OSV.devを利用した脆弱性の照合、診断結果の履歴管理、対応判断の記録などに対応しています。
+📦 [Download MonaBase](https://github.com/eijiikemura/monabase/releases)
 
-GUIとCLIの両方から利用できます。
+🎥 [MonaBase Tech — YouTube](https://www.youtube.com/@eijiikemura)
 
-- [公式サイト](https://eijiikemura.github.io/MonaTrack/ja/)
-- [GitHub](https://github.com/eijiikemura/MonaTrack)
+## 🔧 Development
 
-## 開発について
+I mainly work on database development, SQL, AI-assisted workflows, and developer tools.
 
-個人開発なので、自分のペースで機能追加や改善を行っています。
+MonaBase is an ongoing personal project. I improve it based on real-world usage, technical experiments, and lessons learned along the way.
 
-新しい技術を試したり、実際に使って気づいた問題を修正したりしながら、開発を続けています。
+## 📢 Follow My Updates
 
-開発記録や技術的な試行錯誤は、主にXで発信しています。
+I share MonaBase development updates, technical insights, and tutorials.
 
-- [X（@eijiikemura）](https://x.com/eijiikemura)
+- [X (Twitter) — @eijiikemura](https://x.com/eijiikemura)
+- [YouTube — MonaBase Tech](https://www.youtube.com/@eijiikemura)
 
 ---
 
-公開しているツールが、同じような課題を持つ開発者の役にも立てば嬉しいです。
+MonaBase is free and open source under the Apache License 2.0 license.
+
+If you find it useful, consider giving the repository a ⭐ on GitHub!
